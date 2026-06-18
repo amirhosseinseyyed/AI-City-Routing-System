@@ -22,7 +22,6 @@ public class Environment {
 
         String currBridge = curr.getActiveBridge();
 
-        // آیا در کل نقشه Z وجود دارد؟
         boolean hasZ = false;
 
         String[][] grid = map.getGrid();
@@ -41,7 +40,6 @@ public class Environment {
 
         for (Action action : Action.values()) {
 
-            // فقط وقتی Z در نقشه وجود دارد اجازه STAY بده
             if (action == Action.STAY && !hasZ) {
                 continue;
             }
